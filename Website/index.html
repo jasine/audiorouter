@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AudioRouter - 让每个 Mac 应用去它该去的扬声器。" data-i18n-content="metaDescription" />
+    <title data-i18n="pageTitle">AudioRouter | 每个应用，都有自己的声场</title>
+    <link rel="icon" href="AppIcon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipLink">跳至主要内容</a>
+    <div class="page-noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="AudioRouter 首页" data-i18n-aria-label="brandHome">
+        <img src="AppIcon.svg" width="36" height="36" alt="" />
+        <span>AudioRouter</span>
+      </a>
+      <nav aria-label="主页导航" data-i18n-aria-label="mainNavigation">
+        <a href="#how-it-works" data-i18n="navHow">如何工作</a>
+        <a href="#features" data-i18n="navFeatures">能力</a>
+        <a href="docs/" data-i18n="navDocs">文档</a>
+        <a href="#compare" data-i18n="navCompare">对比</a>
+      </nav>
+      <div class="header-controls">
+        <div class="language-switcher" role="group" aria-label="语言选择" data-i18n-aria-label="languageSelector">
+          <button type="button" data-language="zh-Hans" aria-pressed="true">中</button>
+          <button type="button" data-language="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="header-action" href="#get-started" data-download-link data-i18n="headerAction">下载</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> <span data-i18n="heroKicker">macOS 音频分流工具</span></p>
+          <h1 data-i18n-html="heroTitle">每个应用，<br /><em>都有自己的声场。</em></h1>
+          <p class="hero-intro" data-i18n="heroIntro">把音乐送往 HomePod，把会议留在耳机，把通知留给 Mac。AudioRouter 让声音不再只有一个出口。</p>
+          <div class="hero-actions" id="get-started">
+            <a class="button button-primary" href="#" data-download-link><span data-i18n="betaAction">下载最新版</span> <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#how-it-works"><span data-i18n="howAction">看看它如何工作</span> <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="platform-note"><span data-i18n="platformNote">为 macOS 14.2+ 打造</span> <span></span> <span data-i18n="systemOutputNote">不改变系统默认输出</span></p>
+        </div>
+
+        <div class="routing-stage" aria-label="AudioRouter 路由演示" data-i18n-aria-label="routingDemo">
+          <div class="stage-toolbar">
+            <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span data-i18n="nowPlaying">正在播放</span>
+            <span class="stage-status"><b></b> <span data-i18n="threeRules">3 条规则</span></span>
+          </div>
+          <div class="stage-canvas">
+            <div class="canvas-label label-sources" data-i18n="sources">来源</div>
+            <div class="canvas-label label-output" data-i18n="outputs">输出</div>
+            <svg class="route-lines" viewBox="0 0 710 460" preserveAspectRatio="none" aria-hidden="true">
+              <path class="route route-music" d="M226 91 C 325 91, 347 78, 461 78" />
+              <path class="route route-meet" d="M226 229 C 340 229, 354 229, 461 229" />
+              <path class="route route-browser" d="M226 367 C 329 367, 354 380, 461 380" />
+              <circle class="pulse p1" cx="290" cy="91" r="5" />
+              <circle class="pulse p2" cx="364" cy="229" r="5" />
+              <circle class="pulse p3" cx="314" cy="369" r="5" />
+            </svg>
+
+            <div class="app-node node-music">
+              <div class="app-icon music-mark">N</div>
+              <div><strong data-i18n="musicApp">网易云音乐</strong><small data-i18n="playing">正在播放</small></div>
+              <i class="signal-bars" aria-hidden="true"><b></b><b></b><b></b><b></b></i>
+            </div>
+            <div class="app-node node-meet">
+              <div class="app-icon meet-mark">z</div>
+              <div><strong>Zoom</strong><small data-i18n="microphoneConnected">麦克风已接入</small></div>
+              <i class="signal-bars quiet" aria-hidden="true"><b></b><b></b><b></b><b></b></i>
+            </div>
+            <div class="app-node node-browser">
+              <div class="app-icon browser-mark">C</div>
+              <div><strong>Chrome</strong><small data-i18n="twoTabsPlaying">2 个标签播放中</small></div>
+              <i class="signal-bars soft" aria-hidden="true"><b></b><b></b><b></b><b></b></i>
+            </div>
+
+            <button class="output-node output-homepod is-selected" type="button" data-output="HomePod" data-output-key="homepod" aria-pressed="true">
+              <span class="output-symbol homepod-symbol" aria-hidden="true"><i></i></span>
+              <span><strong>HomePod mini</strong><small data-i18n="livingRoom">客厅</small></span>
+              <b class="live-dot" aria-label="已连接" data-i18n-aria-label="connected"></b>
+            </button>
+            <button class="output-node output-headphones" type="button" data-output="AirPods Pro" data-output-key="airpods" aria-pressed="false">
+              <span class="output-symbol headphones-symbol" aria-hidden="true"></span>
+              <span><strong>AirPods Pro</strong><small data-i18n="personalFocus">个人专注</small></span>
+            </button>
+            <button class="output-node output-mac" type="button" data-output="MacBook 扬声器" data-output-key="macbookSpeaker" aria-pressed="false">
+              <span class="output-symbol mac-symbol" aria-hidden="true"></span>
+              <span><strong data-i18n="macbookSpeaker">MacBook 扬声器</strong><small data-i18n="systemDefault">系统默认</small></span>
+            </button>
+          </div>
+          <div class="stage-footer">
+            <span><i class="lock-icon" aria-hidden="true"></i> <span data-i18n="captureSelectedOnly">仅捕获已选择应用</span></span>
+            <span id="route-feedback" role="status">音乐 → 客厅 HomePod</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="problem-band" aria-labelledby="problem-title">
+        <p class="section-kicker" data-i18n="problemKicker">声音不该是一刀切</p>
+        <div class="problem-grid">
+          <h2 id="problem-title" data-i18n-html="problemTitle">系统只有一个<br />音频出口。<br /><em>你的工作不是。</em></h2>
+          <div class="problem-copy">
+            <p data-i18n="problemIntro">Mac 的默认输出是一把大锤：切到 HomePod，会议、提示音和每个浏览器标签都会跟着走。AudioRouter 给每个应用一条独立路径。</p>
+            <div class="statement-row"><span data-i18n="music">音乐</span><b>→</b><strong data-i18n="roomSpeakers">房间里的扬声器</strong></div>
+            <div class="statement-row"><span data-i18n="meetings">会议</span><b>→</b><strong data-i18n="headphones">耳机</strong></div>
+            <div class="statement-row"><span data-i18n="everythingElse">其他一切</span><b>→</b><strong data-i18n="stillOnMac">仍在 Mac</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="workflow" id="how-it-works" aria-labelledby="workflow-title">
+        <div class="section-heading">
+          <p class="section-kicker" data-i18n="workflowKicker">一条规则，就够了</p>
+          <h2 id="workflow-title" data-i18n-html="workflowTitle">看见应用，选定目的地，<em>剩下交给它。</em></h2>
+        </div>
+        <div class="workflow-grid">
+          <article class="workflow-step">
+            <span class="step-number">01</span>
+            <div class="step-visual visual-apps" aria-hidden="true">
+              <i class="mini-app mini-red"></i><i class="mini-app mini-blue"></i><i class="mini-app mini-yellow"></i><i class="mini-app mini-green"></i>
+              <span class="scan-line"></span>
+            </div>
+            <h3 data-i18n="stepOneTitle">识别正在发声的应用</h3>
+            <p data-i18n="stepOneCopy">从真正播放音频的进程开始，清楚地看见声音来自哪里。</p>
+          </article>
+          <article class="workflow-step">
+            <span class="step-number">02</span>
+            <div class="step-visual visual-route" aria-hidden="true"><span class="route-source">Music</span><b></b><span class="route-target">HomePod</span></div>
+            <h3 data-i18n="stepTwoTitle">指定它该去的地方</h3>
+            <p data-i18n="stepTwoCopy">本机设备或局域网中的 HomePod，都可以成为一条专属路由。</p>
+          </article>
+          <article class="workflow-step">
+            <span class="step-number">03</span>
+            <div class="step-visual visual-auto" aria-hidden="true"><span></span><i></i><b data-i18n="automatic">自动</b></div>
+            <h3 data-i18n="stepThreeTitle">下次播放，自动接管</h3>
+            <p data-i18n="stepThreeCopy">规则会保存。应用开始播放时，输出随之就位，无须再次切换系统声音。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="feature-section" id="features" aria-labelledby="features-title">
+        <div class="section-heading feature-heading">
+          <p class="section-kicker" data-i18n="featuresKicker">不止是“投放”</p>
+          <h2 id="features-title" data-i18n-html="featuresTitle">为声音建立一套<br /><em>更有边界感的秩序。</em></h2>
+        </div>
+        <div class="feature-layout">
+          <article class="feature-card large-feature">
+            <div class="feature-card-top"><span class="card-index">01</span><span class="card-tag" data-i18n="coreCapability">核心能力</span></div>
+            <h3 data-i18n="featureOneTitle">真正的按应用分流</h3>
+            <p data-i18n="featureOneCopy">只有你选中的应用会被路由。其他声音继续留在原来的默认输出，不会被一并带走。</p>
+            <div class="scope-visual" aria-hidden="true">
+              <span class="scope-ring ring-one"></span><span class="scope-ring ring-two"></span>
+              <div class="scope-app"><i></i><b>Music</b></div>
+              <div class="scope-speaker"><i></i><b>HomePod</b></div>
+              <span class="scope-line"></span>
+            </div>
+          </article>
+          <div class="side-features">
+            <article class="feature-card">
+              <div class="feature-card-top"><span class="card-index">02</span><span class="card-icon waves" aria-hidden="true"><i></i><i></i><i></i></span></div>
+              <h3 data-i18n="featureTwoTitle">直接发现 HomePod</h3>
+              <p data-i18n="featureTwoCopy">通过局域网发现扬声器，不必先把它设成 macOS 系统输出。</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-card-top"><span class="card-index">03</span><span class="card-icon spark" aria-hidden="true">✦</span></div>
+              <h3 data-i18n="featureThreeTitle">菜单栏里，随时可控</h3>
+              <p data-i18n="featureThreeCopy">路由状态、音量与停止控制始终在手边，不需要守着终端。</p>
+            </article>
+            <article class="feature-card wide-card">
+              <div><span class="card-index">04</span><h3 data-i18n="featureFourTitle">从稳定的基础开始</h3></div>
+              <p data-i18n="featureFourCopy">默认走已验证的独立 AirPlay 传输路径。AirPlay 2 控制是实验性能力，会清晰标注状态与所需权限。</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="comparison" id="compare" aria-labelledby="compare-title">
+        <div class="comparison-intro">
+          <p class="section-kicker" data-i18n="compareKicker">不是同一类工具</p>
+          <h2 id="compare-title" data-i18n-html="compareTitle">少切换，<br /><em>多一点掌控。</em></h2>
+          <p data-i18n="compareIntro">它不替代系统 AirPlay，而是把系统没有提供的“按应用”这一层补上。</p>
+        </div>
+        <div class="comparison-table" role="region" aria-label="产品能力对比" data-i18n-aria-label="comparisonTable" tabindex="0">
+          <div class="table-row table-head"><span data-i18n="capability">能力</span><strong>AudioRouter</strong><span data-i18n="systemAirplay">系统 AirPlay</span><span data-i18n="virtualAudioTools">常规虚拟音频工具</span></div>
+          <div class="table-row"><span data-i18n="targetSingleApp">指定单个应用</span><strong><i class="yes">●</i> <span data-i18n="nativeRules">原生规则</span></strong><span><i class="no">—</i> <span data-i18n="globalSwitch">全局切换</span></span><span><i class="partial">~</i> <span data-i18n="complexSetup">依赖复杂设置</span></span></div>
+          <div class="table-row"><span data-i18n="homepodNotSystemOutput">HomePod 不设为系统输出</span><strong><i class="yes">●</i> <span data-i18n="supported">支持</span></strong><span><i class="no">—</i> <span data-i18n="unsupported">不支持</span></span><span><i class="partial">~</i> <span data-i18n="variesByTool">因工具而异</span></span></div>
+          <div class="table-row"><span data-i18n="restoreRules">自动恢复规则</span><strong><i class="yes">●</i> <span data-i18n="supported">支持</span></strong><span><i class="no">—</i> <span data-i18n="unsupported">不支持</span></span><span><i class="partial">~</i> <span data-i18n="usuallyManual">通常手动</span></span></div>
+          <div class="table-row"><span data-i18n="homepodDiscovery">针对 HomePod 的发现与状态</span><strong><i class="yes">●</i> <span data-i18n="builtIn">内建</span></strong><span><i class="partial">~</i> <span data-i18n="systemLevel">系统级</span></span><span><i class="no">—</i> <span data-i18n="usuallyAbsent">通常没有</span></span></div>
+        </div>
+      </section>
+
+      <section class="boundary-section" aria-labelledby="boundary-title">
+        <div class="boundary-marker" aria-hidden="true"><span></span><span></span><span></span></div>
+        <div>
+          <p class="section-kicker" data-i18n="boundaryKicker">清楚的边界，可靠的体验</p>
+          <h2 id="boundary-title" data-i18n-html="boundaryTitle">它只承诺<br /><em>它能可靠做到的事。</em></h2>
+        </div>
+        <div class="boundary-copy"><p data-i18n="boundaryCopy">AudioRouter 专注在“将可安全归属的应用音频送往指定输出”。实时游戏与通话不适合 AirPlay 延迟；部分受 DRM 保护的内容、无法可靠识别归属的浏览器进程也会被明确提示，而不是悄悄做出错误路由。</p><a href="#" data-issues-link><span data-i18n="compatibilityAction">反馈问题或建议</span> <span>↗</span></a></div>
+      </section>
+
+      <section class="closing" aria-labelledby="closing-title">
+        <div class="closing-grid" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="section-kicker" data-i18n="closingKicker">现在，听你想听的</p>
+        <h2 id="closing-title" data-i18n-html="closingTitle">让你的 Mac<br />终于懂得<em>分寸。</em></h2>
+        <a class="button button-light" href="#" data-download-link><span data-i18n="betaAction">下载最新版</span> <span aria-hidden="true">↓</span></a>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top"><img src="AppIcon.svg" width="28" height="28" alt="" /><span>AudioRouter</span></a>
+      <p data-i18n="footerLineOne">Per-app audio routing for macOS.</p>
+      <p data-i18n="footerLineTwo">Built for the sounds that matter.</p>
+      <a href="docs/" data-i18n="navDocs">文档</a>
+      <a href="#" data-releases-link data-i18n="releaseHistory">版本记录</a>
+      <a href="#" data-issues-link data-i18n="feedback">问题与建议</a>
+    </footer>
+    <script src="site-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

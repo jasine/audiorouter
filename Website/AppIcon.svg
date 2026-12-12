@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="surface" x1="160" y1="120" x2="864" y2="904" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B2142"/>
+      <stop offset="1" stop-color="#10162F"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="336" y1="350" x2="688" y2="674" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75E7FF"/>
+      <stop offset="1" stop-color="#7C82FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="url(#surface)"/>
+  <rect x="158" y="158" width="708" height="708" rx="182" fill="#202952" stroke="#4E5D9A" stroke-opacity=".45" stroke-width="12"/>
+  <path d="M312 512h124c42 0 76-34 76-76v-48c0-42 34-76 76-76h124" fill="none" stroke="url(#signal)" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M312 512h124c42 0 76 34 76 76v48c0 42 34 76 76 76h124" fill="none" stroke="url(#signal)" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="312" cy="512" r="68" fill="#F4F7FF"/>
+  <circle cx="712" cy="388" r="68" fill="#8CEBFF"/>
+  <circle cx="712" cy="636" r="68" fill="#8B91FF"/>
+  <circle cx="312" cy="512" r="23" fill="#1B2142"/>
+  <path d="M694 388h36M712 370v36" stroke="#18213F" stroke-width="14" stroke-linecap="round"/>
+  <path d="M695 636h34" stroke="#EEF1FF" stroke-width="14" stroke-linecap="round"/>
+</svg>
