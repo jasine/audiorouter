@@ -35,6 +35,7 @@ Release notes and download checksums are published with each release. The releas
 
 ## Documentation
 
+- [Getting started](docs/GettingStarted.md)
 - [Diagnostics and privacy](docs/Diagnostics.md)
 - [HomePod ownership and reconnect policy](docs/HomePodOwnership.md)
 - [Multi-output routing](docs/MultiOutputEvaluation.md)

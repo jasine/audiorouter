@@ -19,6 +19,70 @@
     <title data-i18n="pageTitle">AudioRouter | 每个应用，都有自己的声场</title>
     <link rel="icon" href="AppIcon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "AudioRouter",
+          "operatingSystem": "macOS 14.2+",
+          "applicationCategory": "MultimediaApplication",
+          "description": "Per-app audio routing for macOS. Route selected applications to local devices or HomePod without changing the system default output.",
+          "url": "https://audiorouter.context-tech.com/",
+          "downloadUrl": "https://github.com/jasine/audiorouter/releases/latest",
+          "image": "https://audiorouter.context-tech.com/og-image.png",
+          "author": {
+            "@type": "Organization",
+            "name": "Context Tech",
+            "url": "https://www.context-tech.com/"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Context Tech",
+            "url": "https://www.context-tech.com/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Will AudioRouter change my Mac's system output?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. AudioRouter only routes the app you choose; other system audio keeps its existing output."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need extra permissions?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Routing app audio needs System Audio Capture. Accessibility is only needed for optional media controls."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does AudioRouter support HomePod?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. AudioRouter discovers HomePod on your local network without making it the macOS output first."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are the limits?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Real-time calls and games, DRM-protected content, and browser audio that cannot be attributed may not be routable."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main" data-i18n="skipLink">跳至主要内容</a>
