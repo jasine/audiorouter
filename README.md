@@ -45,11 +45,15 @@ Release notes and download checksums are published with each release. The releas
 
 ## Support
 
-Before reporting a problem, update to the newest build and check whether it is already listed in the [known issues](docs/AirPlay2KnownIssues.md). If it still occurs, open a report with the [bug report form](https://github.com/jasine/audiorouter/issues/new?template=bug.yml). Product ideas can be submitted with the [feature request form](https://github.com/jasine/audiorouter/issues/new?template=feature.yml).
+See [SUPPORT.md](SUPPORT.md). Before reporting a problem, update to the newest build and check whether it is already listed in the [known issues](docs/AirPlay2KnownIssues.md). If it still occurs, open a report with the [bug report form](https://github.com/jasine/audiorouter/issues/new?template=bug.yml). Product ideas can be submitted with the [feature request form](https://github.com/jasine/audiorouter/issues/new?template=feature.yml).
 
 ## Repository scope
 
 This repository hosts public release artifacts, the product website, documentation, and issue tracking. The application source code is maintained separately and is not published here.
+
+## Security
+
+Report security issues privately through [GitHub vulnerability reporting](https://github.com/jasine/audiorouter/security/advisories/new). Please do not use public issues for unpatched security problems.
 
 ## License
 
