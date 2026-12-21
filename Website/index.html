@@ -4,6 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="AudioRouter - 让每个 Mac 应用去它该去的扬声器。" data-i18n-content="metaDescription" />
+    <meta name="theme-color" content="#0b0d0c" />
+    <link rel="canonical" href="https://audiorouter.context-tech.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://audiorouter.context-tech.com/" />
+    <meta property="og:site_name" content="AudioRouter" />
+    <meta property="og:title" content="AudioRouter | 每个应用，都有自己的声场" />
+    <meta property="og:description" content="让每个 Mac 应用去它该去的扬声器。" />
+    <meta property="og:image" content="https://audiorouter.context-tech.com/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AudioRouter | 每个应用，都有自己的声场" />
+    <meta name="twitter:description" content="把单个 Mac 应用送往本机输出或 HomePod，而不改变系统默认输出。" />
+    <meta name="twitter:image" content="https://audiorouter.context-tech.com/og-image.png" />
     <title data-i18n="pageTitle">AudioRouter | 每个应用，都有自己的声场</title>
     <link rel="icon" href="AppIcon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
@@ -22,6 +34,7 @@
         <a href="#features" data-i18n="navFeatures">能力</a>
         <a href="docs/" data-i18n="navDocs">文档</a>
         <a href="#compare" data-i18n="navCompare">对比</a>
+        <a href="#faq" data-i18n="navFaq">常见问题</a>
         <a href="#" data-github-link data-i18n="navGitHub">GitHub</a>
       </nav>
       <div class="header-controls">
@@ -192,6 +205,31 @@
           <div class="table-row"><span data-i18n="homepodNotSystemOutput">HomePod 不设为系统输出</span><strong><i class="yes">●</i> <span data-i18n="supported">支持</span></strong><span><i class="no">—</i> <span data-i18n="unsupported">不支持</span></span><span><i class="partial">~</i> <span data-i18n="variesByTool">因工具而异</span></span></div>
           <div class="table-row"><span data-i18n="restoreRules">自动恢复规则</span><strong><i class="yes">●</i> <span data-i18n="supported">支持</span></strong><span><i class="no">—</i> <span data-i18n="unsupported">不支持</span></span><span><i class="partial">~</i> <span data-i18n="usuallyManual">通常手动</span></span></div>
           <div class="table-row"><span data-i18n="homepodDiscovery">针对 HomePod 的发现与状态</span><strong><i class="yes">●</i> <span data-i18n="builtIn">内建</span></strong><span><i class="partial">~</i> <span data-i18n="systemLevel">系统级</span></span><span><i class="no">—</i> <span data-i18n="usuallyAbsent">通常没有</span></span></div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading">
+          <p class="section-kicker"><span></span><span data-i18n="faqKicker">常见问题</span></p>
+          <h2 id="faq-title" data-i18n-html="faqTitle">先讲清楚，<br /><em>再开始使用。</em></h2>
+        </div>
+        <div class="faq-grid">
+          <div class="faq-card">
+            <h3 data-i18n="faqOneQ">会不会改变系统默认输出？</h3>
+            <p data-i18n="faqOneA">不会。AudioRouter 只路由你选择的应用，其他系统声音继续走原来的输出。</p>
+          </div>
+          <div class="faq-card">
+            <h3 data-i18n="faqTwoQ">需要哪些权限？</h3>
+            <p data-i18n="faqTwoA">路由应用音频需要系统音频捕获权限。辅助功能权限只用于可选的播放控制。</p>
+          </div>
+          <div class="faq-card">
+            <h3 data-i18n="faqThreeQ">支持哪些输出？</h3>
+            <p data-i18n="faqThreeA">支持本机输出和局域网中的 HomePod。HomePod 不需要先设成 macOS 系统输出。</p>
+          </div>
+          <div class="faq-card">
+            <h3 data-i18n="faqFourQ">有哪些限制？</h3>
+            <p data-i18n="faqFourA">实时游戏与通话不适合 AirPlay 延迟；部分 DRM 内容和无法归属的浏览器音频也可能不能路由。</p>
+          </div>
         </div>
       </section>
 
