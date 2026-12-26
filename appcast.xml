@@ -1,0 +1,16 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>AudioRouter</title>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Sat, 26 Dec 2026 17:55:43 +0800</pubDate>
+            <link>https://audiorouter.context-tech.com/</link>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/jasine/audiorouter/releases/download/v0.4.0/AudioRouter-0.4.0.zip" length="11380775" type="application/octet-stream" sparkle:edSignature="juR909S3SS0yzBh1DYWf33fJbiLQqD1ODbFyaejB1wzuZAq/f2O9iaDA32FxtCzkRRr9sRHPg8t5378QR6k7AA=="/>
+        </item>
+    </channel>
+</rss>
